@@ -1,0 +1,11 @@
+../Src/main.c:111:13:cycle_operand	3
+../Src/main.c:117:12:append_digit	3
+../Src/main.c:40:6:get_key	9
+../Src/main.c:79:6:show_char	1
+../Src/main.c:85:6:clear_screen	1
+../Src/main.c:90:6:show_expression	4
+../Src/main.c:127:6:show_result	1
+../Src/main.c:196:6:SystemClock_Config	1
+../Src/main.c:23:6:init	1
+../Src/main.c:135:5:main	15
+../Src/main.c:238:6:Error_Handler	1
